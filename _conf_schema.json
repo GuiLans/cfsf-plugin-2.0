@@ -1,0 +1,45 @@
+{
+  "daily_reward": {
+    "description": "每日签到奖励(CF)",
+    "type": "int",
+    "default": 1000,
+    "hint": "用户每日签到获得的CF奖励数量"
+  },
+  "consecutive_rewards": {
+    "description": "连续签到奖励配置",
+    "type": "object",
+    "hint": "配置连续签到的额外奖励",
+    "items": {
+      "day_3": {
+        "description": "连续3天奖励",
+        "type": "int", 
+        "default": 500,
+        "hint": "连续签到3天的额外奖励"
+      },
+      "day_7": {
+        "description": "连续7天奖励", 
+        "type": "int",
+        "default": 2000,
+        "hint": "连续签到7天的额外奖励"
+      },
+      "day_15": {
+        "description": "连续15天奖励",
+        "type": "int", 
+        "default": 5000,
+        "hint": "连续签到15天的额外奖励"
+      },
+      "day_30": {
+        "description": "连续30天奖励",
+        "type": "int",
+        "default": 10000,
+        "hint": "连续签到30天的额外奖励"
+      }
+    }
+  },
+  "admin_users": {
+    "description": "管理员用户ID列表",
+    "type": "list",
+    "default": [],
+    "hint": "拥有修改签到奖励权限的用户ID列表"
+  }
+}
